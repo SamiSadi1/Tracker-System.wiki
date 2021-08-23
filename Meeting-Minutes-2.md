@@ -19,7 +19,7 @@ Actions
 |:-------------------------:|:-------------------------------:|:----------:|
 | Use case diagram  | AR, SS                          | 14/07/2021 |
 | Use case details        | MM, MA                           | 14/07/2021 |
-| Create a Draft UI Design for  "Search for complains" Use Case | AR                         | 14/07/2021 |
+| Create a Draft UI Design for  "Search for complaints" Use Case | AR                         | 14/07/2021 |
 | Create a Draft UI Design for  "Location and Distance Calculation" Use Case     | AR                           | 14/07/2021 |
 | Create a Draft UI Design for  "Messaging" Use Case | SS                          | 14/07/2021 |
 | Create a Draft UI Design for  "Attendance system" Use Case       | SS                          | 14/07/2021 |
